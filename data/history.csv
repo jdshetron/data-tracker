@@ -5479,3 +5479,277 @@ date,item_id,item,source,category,data_date,views,views_prev_day,views_7d_avg,vi
 2026-11-29,you,You,tv,TV,2026-11-28,1913,1692,1915.4,2172,1653,You_(TV_series)
 2026-11-29,your-name,Your Name,movies,Movie,2026-11-28,1615,1454,1572.6,1790,1426,Your_Name
 2026-11-29,zootopia,Zootopia,movies,Movie,2026-11-28,1756,1643,1556.7,1756,1357,Zootopia
+2026-12-01,12-angry-men,12 Angry Men,movies,Movie,2026-11-29,2086,2566,2059.7,2566,1657,12_Angry_Men
+2026-12-01,2001-a-space-odyssey,2001: A Space Odyssey,movies,Movie,2026-11-29,3865,4087,3707.1,4424,3124,2001:_A_Space_Odyssey
+2026-12-01,a-clockwork-orange,A Clockwork Orange,movies,Movie,2026-11-29,3522,3576,3013.0,3576,2578,A_Clockwork_Orange_(film)
+2026-12-01,a-minecraft-movie,A Minecraft Movie,movies,Movie,2026-11-29,1726,1745,1581.4,1745,1423,A_Minecraft_Movie
+2026-12-01,abbott-elementary,Abbott Elementary,tv,TV,2026-11-29,4044,3810,4155.3,4684,3666,Abbott_Elementary
+2026-12-01,adolescence,Adolescence,tv,TV,2026-11-29,2381,2132,2070.4,2381,1831,Adolescence_(TV_series)
+2026-12-01,alien,Alien,movies,Movie,2026-11-29,2841,2946,2672.4,2946,2405,Alien_(film)
+2026-12-01,aliens,Aliens,movies,Movie,2026-11-29,2040,2051,1931.0,2051,1754,Aliens_(film)
+2026-12-01,amadeus,Amadeus,movies,Movie,2026-11-29,1654,1709,1623.4,1793,1474,Amadeus_(film)
+2026-12-01,amelie,Amélie,movies,Movie,2026-11-29,1541,1520,1484.3,1775,1150,Amélie
+2026-12-01,andor,Andor,tv,TV,2026-11-29,3203,2778,2709.0,3203,2437,Andor
+2026-12-01,anora,Anora,movies,Movie,2026-11-29,10378,4087,4329.7,10378,2949,Anora
+2026-12-01,apocalypse-now,Apocalypse Now,movies,Movie,2026-11-29,4154,4890,3786.0,4890,2672,Apocalypse_Now
+2026-12-01,arcane,Arcane,tv,TV,2026-11-29,1866,1668,1721.3,1892,1549,Arcane_(TV_series)
+2026-12-01,arrested-development,Arrested Development,tv,TV,2026-11-29,2317,1951,2008.7,2317,1840,Arrested_Development
+2026-12-01,atlanta,Atlanta,tv,TV,2026-11-29,743,952,837.3,952,743,Atlanta_(TV_series)
+2026-12-01,attack-on-titan,Attack on Titan,tv,TV,2026-11-29,3101,3017,2906.4,3101,2783,Attack_on_Titan
+2026-12-01,avatar,Avatar,movies,Movie,2026-11-29,3797,3827,3696.6,4291,3226,Avatar_(2009_film)
+2026-12-01,avatar-the-last-airbender,Avatar: The Last Airbender,tv,TV,2026-11-29,2908,2822,2700.1,2908,2528,Avatar:_The_Last_Airbender
+2026-12-01,avatar-the-way-of-water,Avatar: The Way of Water,movies,Movie,2026-11-29,2446,2579,2588.7,3879,1915,Avatar:_The_Way_of_Water
+2026-12-01,avengers-endgame,Avengers: Endgame,movies,Movie,2026-11-29,11541,11599,12123.7,14158,11013,Avengers:_Endgame
+2026-12-01,avengers-infinity-war,Avengers: Infinity War,movies,Movie,2026-11-29,4972,4858,4725.3,4972,4323,Avengers:_Infinity_War
+2026-12-01,baby-reindeer,Baby Reindeer,tv,TV,2026-11-29,983,1038,1055.4,1362,869,Baby_Reindeer
+2026-12-01,back-to-the-future,Back to the Future,movies,Movie,2026-11-29,2515,2539,2792.3,4228,2416,Back_to_the_Future
+2026-12-01,band-of-brothers,Band of Brothers,tv,TV,2026-11-29,5412,4424,5042.9,6490,3750,Band_of_Brothers_(miniseries)
+2026-12-01,barbie,Barbie,movies,Movie,2026-11-29,2599,2497,2280.7,2599,2076,Barbie_(film)
+2026-12-01,barry,Barry,tv,TV,2026-11-29,1456,1497,1446.0,1706,1254,Barry_(TV_series)
+2026-12-01,batman-begins,Batman Begins,movies,Movie,2026-11-29,2388,2519,2344.0,2568,2128,Batman_Begins
+2026-12-01,better-call-saul,Better Call Saul,tv,TV,2026-11-29,3802,3750,3732.7,4038,3378,Better_Call_Saul
+2026-12-01,big-little-lies,Big Little Lies,tv,TV,2026-11-29,2340,2196,2126.7,2340,1890,Big_Little_Lies_(TV_series)
+2026-12-01,black-mirror,Black Mirror,tv,TV,2026-11-29,3752,3367,3475.7,3757,3080,Black_Mirror
+2026-12-01,black-panther,Black Panther,movies,Movie,2026-11-29,3133,3479,2755.4,3479,2349,Black_Panther_(film)
+2026-12-01,blade-runner,Blade Runner,movies,Movie,2026-11-29,21728,22902,17091.6,22902,7183,Blade_Runner
+2026-12-01,blade-runner-2049,Blade Runner 2049,movies,Movie,2026-11-29,17590,17554,13926.6,17590,7326,Blade_Runner_2049
+2026-12-01,boardwalk-empire,Boardwalk Empire,tv,TV,2026-11-29,1941,1836,1916.1,2384,1699,Boardwalk_Empire
+2026-12-01,bojack-horseman,BoJack Horseman,tv,TV,2026-11-29,1239,1234,1294.4,1394,1234,BoJack_Horseman
+2026-12-01,braveheart,Braveheart,movies,Movie,2026-11-29,1760,1897,1859.0,2290,1596,Braveheart
+2026-12-01,breaking-bad,Breaking Bad,tv,TV,2026-11-29,5815,5272,5345.7,5815,4912,Breaking_Bad
+2026-12-01,bridgerton,Bridgerton,tv,TV,2026-11-29,3050,3026,2894.7,3050,2650,Bridgerton
+2026-12-01,brooklyn-nine-nine,Brooklyn Nine-Nine,tv,TV,2026-11-29,2030,1957,1947.3,2030,1852,Brooklyn_Nine-Nine
+2026-12-01,buffy-the-vampire-slayer,Buffy the Vampire Slayer,tv,TV,2026-11-29,2482,2376,2235.9,2482,2015,Buffy_the_Vampire_Slayer
+2026-12-01,casablanca,Casablanca,movies,Movie,2026-11-29,2631,2758,3138.3,4565,2525,Casablanca_(film)
+2026-12-01,cheers,Cheers,tv,TV,2026-11-29,2025,2360,2316.4,2590,2025,Cheers
+2026-12-01,chernobyl,Chernobyl,tv,TV,2026-11-29,2253,1974,2073.6,2313,1886,Chernobyl_(miniseries)
+2026-12-01,citizen-kane,Citizen Kane,movies,Movie,2026-11-29,2554,2576,2542.3,2704,2280,Citizen_Kane
+2026-12-01,cobra-kai,Cobra Kai,tv,TV,2026-11-29,1524,1381,1375.9,1524,1271,Cobra_Kai
+2026-12-01,coco,Coco,movies,Movie,2026-11-29,2171,2721,2111.7,2721,1832,Coco_(2017_film)
+2026-12-01,conclave,Conclave,movies,Movie,2026-11-29,2436,2747,2373.0,2866,1981,Conclave_(film)
+2026-12-01,curb-your-enthusiasm,Curb Your Enthusiasm,tv,TV,2026-11-29,2633,2375,2314.9,2633,2004,Curb_Your_Enthusiasm
+2026-12-01,dark,Dark,tv,TV,2026-11-29,4646,4607,3873.9,4741,2864,Dark_(TV_series)
+2026-12-01,deadpool-wolverine,Deadpool & Wolverine,movies,Movie,2026-11-29,6899,6691,6522.7,8337,5139,Deadpool_&_Wolverine
+2026-12-01,demon-slayer,Demon Slayer,tv,TV,2026-11-29,2397,2247,2036.3,2397,1804,Demon_Slayer:_Kimetsu_no_Yaiba
+2026-12-01,dexter,Dexter,tv,TV,2026-11-29,6528,6621,5896.6,6621,5053,Dexter_(TV_series)
+2026-12-01,die-hard,Die Hard,movies,Movie,2026-11-29,6505,6445,5066.3,6505,3151,Die_Hard
+2026-12-01,django-unchained,Django Unchained,movies,Movie,2026-11-29,2419,2528,2470.6,2975,2288,Django_Unchained
+2026-12-01,doctor-who,Doctor Who,tv,TV,2026-11-29,4227,4162,6106.0,15416,3904,Doctor_Who
+2026-12-01,downton-abbey,Downton Abbey,tv,TV,2026-11-29,3390,3075,2858.3,3390,2538,Downton_Abbey
+2026-12-01,dragon-ball-z,Dragon Ball Z,tv,TV,2026-11-29,1299,1464,1268.3,1464,1141,Dragon_Ball_Z
+2026-12-01,dune,Dune,movies,Movie,2026-11-29,16419,16734,12673.9,16734,9829,Dune_(2021_film)
+2026-12-01,dune-part-two,Dune: Part Two,movies,Movie,2026-11-29,12374,12183,9546.7,12374,7703,Dune:_Part_Two
+2026-12-01,dunkirk,Dunkirk,movies,Movie,2026-11-29,3115,3324,2937.7,3324,2419,Dunkirk_(2017_film)
+2026-12-01,e-t-the-extra-terrestrial,E.T. the Extra-Terrestrial,movies,Movie,2026-11-29,2354,2798,2389.9,2798,1960,E.T._the_Extra-Terrestrial
+2026-12-01,emily-in-paris,Emily in Paris,tv,TV,2026-11-29,1722,1513,1500.1,1722,1367,Emily_in_Paris
+2026-12-01,euphoria,Euphoria,tv,TV,2026-11-29,4048,3964,3537.1,4048,3147,Euphoria_(American_TV_series)
+2026-12-01,everything-everywhere-all-at-once,Everything Everywhere All at Once,movies,Movie,2026-11-29,4148,4127,3965.3,4343,3582,Everything_Everywhere_All_at_Once
+2026-12-01,f1,F1,movies,Movie,2026-11-29,3030,3027,2737.1,3030,2523,F1_(film)
+2026-12-01,fallout,Fallout,tv,TV,2026-11-29,3297,3041,2899.1,3297,2494,Fallout_(American_TV_series)
+2026-12-01,family-guy,Family Guy,tv,TV,2026-11-29,3300,2515,2798.1,3300,2515,Family_Guy
+2026-12-01,fargo,Fargo,tv,TV,2026-11-29,4393,3995,3959.4,4461,3419,Fargo_(TV_series)
+2026-12-01,fight-club,Fight Club,movies,Movie,2026-11-29,3392,3171,3031.0,3392,2770,Fight_Club
+2026-12-01,finding-nemo,Finding Nemo,movies,Movie,2026-11-29,1997,1740,1658.1,1997,1419,Finding_Nemo
+2026-12-01,fleabag,Fleabag,tv,TV,2026-11-29,2513,2496,2471.1,2928,2253,Fleabag
+2026-12-01,forrest-gump,Forrest Gump,movies,Movie,2026-11-29,3055,5445,3453.9,5445,2400,Forrest_Gump
+2026-12-01,frasier,Frasier,tv,TV,2026-11-29,1804,1921,2058.6,2467,1804,Frasier
+2026-12-01,friends,Friends,tv,TV,2026-11-29,4574,4474,4599.1,5132,4207,Friends
+2026-12-01,frozen,Frozen,movies,Movie,2026-11-29,3030,3123,2824.3,3410,2121,Frozen_(2013_film)
+2026-12-01,furiosa,Furiosa,movies,Movie,2026-11-29,2325,1788,1759.0,2325,1522,Furiosa:_A_Mad_Max_Saga
+2026-12-01,game-of-thrones,Game of Thrones,tv,TV,2026-11-29,6287,5934,5592.6,6287,5172,Game_of_Thrones
+2026-12-01,get-out,Get Out,movies,Movie,2026-11-29,3278,3003,3325.6,4756,2383,Get_Out
+2026-12-01,gilmore-girls,Gilmore Girls,tv,TV,2026-11-29,4792,4188,4365.9,4792,3976,Gilmore_Girls
+2026-12-01,ginny-georgia,Ginny & Georgia,tv,TV,2026-11-29,1858,1740,1749.7,1893,1549,Ginny_&_Georgia
+2026-12-01,gladiator,Gladiator,movies,Movie,2026-11-29,4313,6207,5453.4,14460,3145,Gladiator_(2000_film)
+2026-12-01,gladiator-ii,Gladiator II,movies,Movie,2026-11-29,4037,4746,3526.0,4860,2689,Gladiator_II
+2026-12-01,godzilla-minus-one,Godzilla Minus One,movies,Movie,2026-11-29,8245,8529,9250.1,12119,8130,Godzilla_Minus_One
+2026-12-01,good-will-hunting,Good Will Hunting,movies,Movie,2026-11-29,3601,4595,3374.6,4595,2798,Good_Will_Hunting
+2026-12-01,goodfellas,Goodfellas,movies,Movie,2026-11-29,3947,3718,3531.3,3947,3231,Goodfellas
+2026-12-01,grey-s-anatomy,Grey's Anatomy,tv,TV,2026-11-29,6182,6063,6124.9,6302,5840,Grey's_Anatomy
+2026-12-01,guardians-of-the-galaxy,Guardians of the Galaxy,movies,Movie,2026-11-29,2777,2885,2573.7,2885,2423,Guardians_of_the_Galaxy_(film)
+2026-12-01,hacks,Hacks,tv,TV,2026-11-29,1779,1510,1619.6,1824,1502,Hacks
+2026-12-01,harry-potter-and-the-deathly-hallows-part-2,Harry Potter and the Deathly Hallows – Part 2,movies,Movie,2026-11-29,2278,2244,1949.0,2278,1725,Harry_Potter_and_the_Deathly_Hallows_–_Part_2
+2026-12-01,harry-potter-and-the-philosopher-s-stone,Harry Potter and the Philosopher's Stone,movies,Movie,2026-11-29,4179,4128,3668.7,4179,3165,Harry_Potter_and_the_Philosopher's_Stone_(film)
+2026-12-01,heat,Heat,movies,Movie,2026-11-29,6199,5832,5270.1,6199,4554,Heat_(1995_film)
+2026-12-01,hereditary,Hereditary,movies,Movie,2026-11-29,3806,3663,3132.3,3806,2641,Hereditary_(film)
+2026-12-01,home-alone,Home Alone,movies,Movie,2026-11-29,18404,15326,13016.9,18404,9075,Home_Alone
+2026-12-01,house,House,tv,TV,2026-11-29,3621,3621,3433.4,3635,3161,House_(TV_series)
+2026-12-01,house-of-the-dragon,House of the Dragon,tv,TV,2026-11-29,4678,4305,3999.0,4678,3735,House_of_the_Dragon
+2026-12-01,how-i-met-your-mother,How I Met Your Mother,tv,TV,2026-11-29,2332,2267,2319.1,2510,2154,How_I_Met_Your_Mother
+2026-12-01,inception,Inception,movies,Movie,2026-11-29,4294,4301,3861.4,4301,3514,Inception
+2026-12-01,inglourious-basterds,Inglourious Basterds,movies,Movie,2026-11-29,4017,3958,4029.0,4306,3916,Inglourious_Basterds
+2026-12-01,inside-out,Inside Out,movies,Movie,2026-11-29,1298,1175,1176.4,1298,1076,Inside_Out
+2026-12-01,inside-out-2,Inside Out 2,movies,Movie,2026-11-29,1771,1494,1483.1,1771,1358,Inside_Out_2
+2026-12-01,interstellar,Interstellar,movies,Movie,2026-11-29,8946,12009,8739.4,12009,6818,Interstellar_(film)
+2026-12-01,invincible,Invincible,tv,TV,2026-11-29,2258,2109,2114.1,2307,1995,Invincible_(TV_series)
+2026-12-01,iron-man,Iron Man,movies,Movie,2026-11-29,3341,3300,3208.0,3344,3072,Iron_Man_(2008_film)
+2026-12-01,it-s-always-sunny-in-philadelphia,It's Always Sunny in Philadelphia,tv,TV,2026-11-29,3358,2921,2895.6,3358,2696,It's_Always_Sunny_in_Philadelphia
+2026-12-01,jaws,Jaws,movies,Movie,2026-11-29,1945,2155,2218.6,3625,1865,Jaws_(film)
+2026-12-01,john-wick,John Wick,movies,Movie,2026-11-29,3835,3761,2889.7,3835,2407,John_Wick_(film)
+2026-12-01,joker,Joker,movies,Movie,2026-11-29,2302,2478,2192.6,2539,1926,Joker_(2019_film)
+2026-12-01,jujutsu-kaisen,Jujutsu Kaisen,tv,TV,2026-11-29,3035,2851,2796.6,3035,2580,Jujutsu_Kaisen
+2026-12-01,jurassic-park,Jurassic Park,movies,Movie,2026-11-29,3205,3152,2813.1,3325,2410,Jurassic_Park
+2026-12-01,kill-bill-volume-1,Kill Bill: Volume 1,movies,Movie,2026-11-29,1938,2196,1795.1,2196,1508,Kill_Bill:_Volume_1
+2026-12-01,killers-of-the-flower-moon,Killers of the Flower Moon,movies,Movie,2026-11-29,3381,3521,3210.7,3521,2942,Killers_of_the_Flower_Moon
+2026-12-01,killing-eve,Killing Eve,tv,TV,2026-11-29,2345,2292,1987.3,2345,1644,Killing_Eve
+2026-12-01,la-la-land,La La Land,movies,Movie,2026-11-29,2761,2427,2395.7,2761,2057,La_La_Land
+2026-12-01,landman,Landman,tv,TV,2026-11-29,5766,5541,5507.1,5766,5167,Landman_(TV_series)
+2026-12-01,lawrence-of-arabia,Lawrence of Arabia,movies,Movie,2026-11-29,3621,3455,3227.6,3621,2876,Lawrence_of_Arabia_(film)
+2026-12-01,life-is-beautiful,Life Is Beautiful,movies,Movie,2026-11-29,1421,1568,1665.4,2001,1421,Life_Is_Beautiful
+2026-12-01,loki,Loki,tv,TV,2026-11-29,4930,4730,4341.3,4930,3865,Loki_(TV_series)
+2026-12-01,lost,Lost,tv,TV,2026-11-29,2817,2543,2614.3,3105,2172,Lost_(TV_series)
+2026-12-01,lupin,Lupin,tv,TV,2026-11-29,4337,4031,4110.6,4942,3613,Lupin_(French_TV_series)
+2026-12-01,mad-max-fury-road,Mad Max: Fury Road,movies,Movie,2026-11-29,1920,1879,1782.6,1989,1614,Mad_Max:_Fury_Road
+2026-12-01,mad-men,Mad Men,tv,TV,2026-11-29,3639,3307,3508.1,4218,2905,Mad_Men
+2026-12-01,mare-of-easttown,Mare of Easttown,tv,TV,2026-11-29,1629,1416,1283.0,1629,1096,Mare_of_Easttown
+2026-12-01,mean-girls,Mean Girls,movies,Movie,2026-11-29,3031,2900,2604.0,3031,2248,Mean_Girls
+2026-12-01,memento,Memento,movies,Movie,2026-11-29,3314,3176,2980.0,3314,2666,Memento_(film)
+2026-12-01,mindhunter,Mindhunter,tv,TV,2026-11-29,2523,2465,2992.7,4780,2317,Mindhunter_(TV_series)
+2026-12-01,moana,Moana,movies,Movie,2026-11-29,2274,2045,1939.9,2274,1687,Moana_(2016_film)
+2026-12-01,modern-family,Modern Family,tv,TV,2026-11-29,3663,3469,3627.1,3732,3469,Modern_Family
+2026-12-01,money-heist,Money Heist,tv,TV,2026-11-29,1397,1445,1382.6,1445,1286,Money_Heist
+2026-12-01,mr-robot,Mr. Robot,tv,TV,2026-11-29,1717,1896,1738.6,1896,1577,Mr._Robot
+2026-12-01,my-neighbor-totoro,My Neighbor Totoro,movies,Movie,2026-11-29,1635,1689,1472.6,1689,1311,My_Neighbor_Totoro
+2026-12-01,narcos,Narcos,tv,TV,2026-11-29,1474,1171,1132.3,1474,996,Narcos
+2026-12-01,naruto,Naruto,tv,TV,2026-11-29,1969,2208,2141.4,2649,1811,Naruto
+2026-12-01,no-country-for-old-men,No Country for Old Men,movies,Movie,2026-11-29,5326,4744,4599.6,5326,4110,No_Country_for_Old_Men
+2026-12-01,oldboy,Oldboy,movies,Movie,2026-11-29,2898,2715,2255.4,2898,1792,Oldboy_(2003_film)
+2026-12-01,once-upon-a-time-in-hollywood,Once Upon a Time in Hollywood,movies,Movie,2026-11-29,14312,13920,12303.0,14312,8877,Once_Upon_a_Time_in_Hollywood
+2026-12-01,one-battle-after-another,One Battle After Another,movies,Movie,2026-11-29,6668,6657,5798.3,6668,4993,One_Battle_After_Another
+2026-12-01,one-piece-2023,One Piece (2023),tv,TV,2026-11-29,2002,2214,1948.9,2214,1752,One_Piece_(2023_TV_series)
+2026-12-01,only-murders-in-the-building,Only Murders in the Building,tv,TV,2026-11-29,5573,5296,5777.3,8303,4761,Only_Murders_in_the_Building
+2026-12-01,oppenheimer,Oppenheimer,movies,Movie,2026-11-29,18276,6535,7550.9,18276,5282,Oppenheimer_(film)
+2026-12-01,outer-banks,Outer Banks,tv,TV,2026-11-29,1300,1238,1218.4,1309,1094,Outer_Banks_(TV_series)
+2026-12-01,ozark,Ozark,tv,TV,2026-11-29,2653,2495,2562.9,2678,2402,Ozark_(TV_series)
+2026-12-01,pan-s-labyrinth,Pan's Labyrinth,movies,Movie,2026-11-29,1551,1728,1673.3,1891,1480,Pan's_Labyrinth
+2026-12-01,parasite,Parasite,movies,Movie,2026-11-29,3481,3476,2893.0,3481,2374,Parasite_(2019_film)
+2026-12-01,parks-and-recreation,Parks and Recreation,tv,TV,2026-11-29,2625,2687,2718.3,2950,2551,Parks_and_Recreation
+2026-12-01,peaky-blinders,Peaky Blinders,tv,TV,2026-11-29,4525,4157,4003.1,4525,3689,Peaky_Blinders_(TV_series)
+2026-12-01,pirates-of-the-caribbean,Pirates of the Caribbean,movies,Movie,2026-11-29,1975,2094,1891.6,2114,1601,Pirates_of_the_Caribbean:_The_Curse_of_the_Black_Pearl
+2026-12-01,poor-things,Poor Things,movies,Movie,2026-11-29,2509,2482,2096.9,2509,1757,Poor_Things_(film)
+2026-12-01,princess-mononoke,Princess Mononoke,movies,Movie,2026-11-29,1901,1770,1565.1,1901,1384,Princess_Mononoke
+2026-12-01,prison-break,Prison Break,tv,TV,2026-11-29,2555,2141,2003.0,2555,1616,Prison_Break
+2026-12-01,psycho,Psycho,movies,Movie,2026-11-29,1905,1818,1749.7,1905,1558,Psycho_(1960_film)
+2026-12-01,pulp-fiction,Pulp Fiction,movies,Movie,2026-11-29,3687,3973,3617.7,3973,3341,Pulp_Fiction
+2026-12-01,raiders-of-the-lost-ark,Raiders of the Lost Ark,movies,Movie,2026-11-29,2424,2964,2273.1,2964,1866,Raiders_of_the_Lost_Ark
+2026-12-01,reacher,Reacher,tv,TV,2026-11-29,4432,4051,3879.1,4432,3494,Reacher_(TV_series)
+2026-12-01,rear-window,Rear Window,movies,Movie,2026-11-29,1091,1064,979.0,1091,811,Rear_Window
+2026-12-01,reservoir-dogs,Reservoir Dogs,movies,Movie,2026-11-29,1939,2153,1912.0,2153,1660,Reservoir_Dogs
+2026-12-01,return-of-the-jedi,Return of the Jedi,movies,Movie,2026-11-29,1481,1390,1427.4,1670,1256,Return_of_the_Jedi
+2026-12-01,rick-and-morty,Rick and Morty,tv,TV,2026-11-29,2183,2047,2018.0,2183,1813,Rick_and_Morty
+2026-12-01,rocky,Rocky,movies,Movie,2026-11-29,14664,16158,13672.6,16158,12004,Rocky
+2026-12-01,saving-private-ryan,Saving Private Ryan,movies,Movie,2026-11-29,6839,2856,3110.0,6839,2150,Saving_Private_Ryan
+2026-12-01,scarface,Scarface,movies,Movie,2026-11-29,3642,3902,3461.7,3902,3187,Scarface_(1983_film)
+2026-12-01,schindler-s-list,Schindler's List,movies,Movie,2026-11-29,3034,3149,3066.1,3336,2782,Schindler's_List
+2026-12-01,schitt-s-creek,Schitt's Creek,tv,TV,2026-11-29,2686,3086,2613.4,3309,1927,Schitt's_Creek
+2026-12-01,se7en,Se7en,movies,Movie,2026-11-29,4043,3851,3546.1,4043,3196,Seven_(1995_film)
+2026-12-01,seinfeld,Seinfeld,tv,TV,2026-11-29,3422,3121,3762.0,5379,2977,Seinfeld
+2026-12-01,seven-samurai,Seven Samurai,movies,Movie,2026-11-29,1334,1343,1192.4,1343,1051,Seven_Samurai
+2026-12-01,severance,Severance,tv,TV,2026-11-29,6686,6027,5866.3,6686,5456,Severance_(TV_series)
+2026-12-01,sex-and-the-city,Sex and the City,tv,TV,2026-11-29,3138,2874,2889.9,3138,2796,Sex_and_the_City
+2026-12-01,sherlock,Sherlock,tv,TV,2026-11-29,2056,2021,1862.6,2056,1699,Sherlock_(TV_series)
+2026-12-01,shogun,Shōgun,tv,TV,2026-11-29,2458,2288,2290.7,2507,2095,Shōgun_(2024_TV_series)
+2026-12-01,shrek,Shrek,movies,Movie,2026-11-29,3157,3197,2545.3,3197,2014,Shrek
+2026-12-01,shrinking,Shrinking,tv,TV,2026-11-29,2278,2100,1878.4,2278,1674,Shrinking
+2026-12-01,silicon-valley,Silicon Valley,tv,TV,2026-11-29,1537,1306,1515.9,2243,1296,Silicon_Valley_(TV_series)
+2026-12-01,sinners,Sinners,movies,Movie,2026-11-29,6125,6025,5369.9,6125,4652,Sinners_(2025_film)
+2026-12-01,slow-horses,Slow Horses,tv,TV,2026-11-29,17275,15776,15255.7,17275,13396,Slow_Horses
+2026-12-01,south-park,South Park,tv,TV,2026-11-29,6122,6468,7019.0,10534,5519,South_Park
+2026-12-01,spider-man-across-the-spider-verse,Spider-Man: Across the Spider-Verse,movies,Movie,2026-11-29,2690,2718,2542.4,2737,2302,Spider-Man:_Across_the_Spider-Verse
+2026-12-01,spider-man-into-the-spider-verse,Spider-Man: Into the Spider-Verse,movies,Movie,2026-11-29,2665,2606,2335.1,2665,1966,Spider-Man:_Into_the_Spider-Verse
+2026-12-01,spider-man-no-way-home,Spider-Man: No Way Home,movies,Movie,2026-11-29,9026,8995,6447.9,9026,4488,Spider-Man:_No_Way_Home
+2026-12-01,spirited-away,Spirited Away,movies,Movie,2026-11-29,2501,2640,2256.4,2640,2016,Spirited_Away
+2026-12-01,squid-game,Squid Game,tv,TV,2026-11-29,2196,2105,2071.0,2196,1995,Squid_Game
+2026-12-01,star-trek-the-next-generation,Star Trek: The Next Generation,tv,TV,2026-11-29,2956,2943,3037.7,3254,2799,Star_Trek:_The_Next_Generation
+2026-12-01,star-wars,Star Wars,movies,Movie,2026-11-29,3475,3578,3541.7,4281,3150,Star_Wars_(film)
+2026-12-01,star-wars-the-force-awakens,Star Wars: The Force Awakens,movies,Movie,2026-11-29,2479,2585,2215.7,2585,2000,Star_Wars:_The_Force_Awakens
+2026-12-01,stranger-things,Stranger Things,tv,TV,2026-11-29,5067,5075,4960.1,5138,4617,Stranger_Things
+2026-12-01,succession,Succession,tv,TV,2026-11-29,4475,3975,4057.6,4520,3536,Succession_(TV_series)
+2026-12-01,suits,Suits,tv,TV,2026-11-29,2320,2316,2396.1,2550,2215,Suits_(American_TV_series)
+2026-12-01,superman-2025,Superman (2025),movies,Movie,2026-11-29,4595,4609,4298.9,4609,3867,Superman_(2025_film)
+2026-12-01,taxi-driver,Taxi Driver,movies,Movie,2026-11-29,4280,9181,4070.6,9181,2870,Taxi_Driver
+2026-12-01,ted-lasso,Ted Lasso,tv,TV,2026-11-29,9361,8574,9096.3,11173,7749,Ted_Lasso
+2026-12-01,tenet,Tenet,movies,Movie,2026-11-29,5700,6499,5709.9,6689,5023,Tenet
+2026-12-01,terminator-2-judgment-day,Terminator 2: Judgment Day,movies,Movie,2026-11-29,2946,3138,2746.4,3138,2345,Terminator_2:_Judgment_Day
+2026-12-01,the-avengers,The Avengers,movies,Movie,2026-11-29,4974,5037,5112.9,6057,4770,The_Avengers_(2012_film)
+2026-12-01,the-batman,The Batman,movies,Movie,2026-11-29,6096,5733,6048.7,7603,5290,The_Batman_(film)
+2026-12-01,the-bear,The Bear,tv,TV,2026-11-29,3544,3297,3117.6,3544,2876,The_Bear_(TV_series)
+2026-12-01,the-big-bang-theory,The Big Bang Theory,tv,TV,2026-11-29,4526,3861,4089.0,4526,3789,The_Big_Bang_Theory
+2026-12-01,the-boy-and-the-heron,The Boy and the Heron,movies,Movie,2026-11-29,2215,2317,2120.0,2406,1938,The_Boy_and_the_Heron
+2026-12-01,the-boys,The Boys,tv,TV,2026-11-29,2960,2802,2719.1,2960,2594,The_Boys_(TV_series)
+2026-12-01,the-brutalist,The Brutalist,movies,Movie,2026-11-29,5870,5789,3071.6,5870,1866,The_Brutalist
+2026-12-01,the-crown,The Crown,tv,TV,2026-11-29,2816,2828,2637.0,2828,2375,The_Crown_(TV_series)
+2026-12-01,the-dark-knight,The Dark Knight,movies,Movie,2026-11-29,3555,3743,3580.6,3814,3338,The_Dark_Knight
+2026-12-01,the-dark-knight-rises,The Dark Knight Rises,movies,Movie,2026-11-29,2942,2979,2943.9,3094,2797,The_Dark_Knight_Rises
+2026-12-01,the-departed,The Departed,movies,Movie,2026-11-29,3863,3708,3396.7,3863,3078,The_Departed
+2026-12-01,the-diplomat,The Diplomat,tv,TV,2026-11-29,11912,10929,11172.6,13399,9412,The_Diplomat_(American_TV_series)
+2026-12-01,the-empire-strikes-back,The Empire Strikes Back,movies,Movie,2026-11-29,1713,1621,1669.9,2293,1446,The_Empire_Strikes_Back
+2026-12-01,the-exorcist,The Exorcist,movies,Movie,2026-11-29,3072,3370,2564.7,3370,2041,The_Exorcist
+2026-12-01,the-fellowship-of-the-ring,The Fellowship of the Ring,movies,Movie,2026-11-29,4669,4243,3717.7,4669,2914,The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring
+2026-12-01,the-fresh-prince-of-bel-air,The Fresh Prince of Bel-Air,tv,TV,2026-11-29,1857,2055,2612.7,4462,1857,The_Fresh_Prince_of_Bel-Air
+2026-12-01,the-godfather,The Godfather,movies,Movie,2026-11-29,7041,7723,6114.9,7723,5088,The_Godfather
+2026-12-01,the-godfather-part-ii,The Godfather Part II,movies,Movie,2026-11-29,3998,4426,3363.1,4426,2739,The_Godfather_Part_II
+2026-12-01,the-good-place,The Good Place,tv,TV,2026-11-29,1636,1600,1715.7,1931,1600,The_Good_Place
+2026-12-01,the-good-the-bad-and-the-ugly,"The Good, the Bad and the Ugly",movies,Movie,2026-11-29,1971,1966,1963.6,2185,1804,"The_Good,_the_Bad_and_the_Ugly"
+2026-12-01,the-grand-budapest-hotel,The Grand Budapest Hotel,movies,Movie,2026-11-29,2405,2298,2210.0,2405,1908,The_Grand_Budapest_Hotel
+2026-12-01,the-green-mile,The Green Mile,movies,Movie,2026-11-29,2952,5188,3123.7,5443,1862,The_Green_Mile_(film)
+2026-12-01,the-handmaid-s-tale,The Handmaid's Tale,tv,TV,2026-11-29,5474,4116,3966.0,5474,3284,The_Handmaid's_Tale_(TV_series)
+2026-12-01,the-hunger-games,The Hunger Games,movies,Movie,2026-11-29,28760,27758,27577.4,35103,24264,The_Hunger_Games_(film)
+2026-12-01,the-last-of-us,The Last of Us,tv,TV,2026-11-29,4638,3816,3475.4,4638,2916,The_Last_of_Us_(TV_series)
+2026-12-01,the-lion-king,The Lion King,movies,Movie,2026-11-29,2881,3257,2915.1,4835,2324,The_Lion_King
+2026-12-01,the-mandalorian,The Mandalorian,tv,TV,2026-11-29,2189,1890,1734.3,2189,1527,The_Mandalorian
+2026-12-01,the-matrix,The Matrix,movies,Movie,2026-11-29,4130,4287,3940.1,4480,3526,The_Matrix
+2026-12-01,the-morning-show,The Morning Show,tv,TV,2026-11-29,1958,1800,1730.0,1958,1560,The_Morning_Show_(American_TV_series)
+2026-12-01,the-office-us,The Office (US),tv,TV,2026-11-29,4154,4196,4112.7,4512,3736,The_Office_(American_TV_series)
+2026-12-01,the-penguin,The Penguin,tv,TV,2026-11-29,1697,1606,1550.1,1697,1432,The_Penguin_(TV_series)
+2026-12-01,the-pianist,The Pianist,movies,Movie,2026-11-29,1678,1687,1485.6,1687,1350,The_Pianist_(2002_film)
+2026-12-01,the-pitt,The Pitt,tv,TV,2026-11-29,5981,5749,5567.4,6110,4994,The_Pitt
+2026-12-01,the-prestige,The Prestige,movies,Movie,2026-11-29,5537,5369,4531.6,5537,3689,The_Prestige
+2026-12-01,the-queen-s-gambit,The Queen's Gambit,tv,TV,2026-11-29,1962,1911,1750.0,1962,1582,The_Queen's_Gambit_(miniseries)
+2026-12-01,the-return-of-the-king,The Return of the King,movies,Movie,2026-11-29,3156,2908,2623.1,3156,2149,The_Lord_of_the_Rings:_The_Return_of_the_King
+2026-12-01,the-rings-of-power,The Rings of Power,tv,TV,2026-11-29,29377,29405,33992.0,50518,27619,The_Lord_of_the_Rings:_The_Rings_of_Power
+2026-12-01,the-sandman,The Sandman,tv,TV,2026-11-29,1574,1378,1398.3,1588,1182,The_Sandman_(TV_series)
+2026-12-01,the-shawshank-redemption,The Shawshank Redemption,movies,Movie,2026-11-29,6884,5205,4428.9,6884,3390,The_Shawshank_Redemption
+2026-12-01,the-shining,The Shining,movies,Movie,2026-11-29,3216,3414,3046.9,3414,2696,The_Shining_(film)
+2026-12-01,the-silence-of-the-lambs,The Silence of the Lambs,movies,Movie,2026-11-29,3472,3519,3237.4,3519,2955,The_Silence_of_the_Lambs_(film)
+2026-12-01,the-simpsons,The Simpsons,tv,TV,2026-11-29,6110,4704,4775.4,6110,4215,The_Simpsons
+2026-12-01,the-sixth-sense,The Sixth Sense,movies,Movie,2026-11-29,3396,3685,3343.3,3826,2940,The_Sixth_Sense
+2026-12-01,the-social-network,The Social Network,movies,Movie,2026-11-29,2902,2920,2992.4,3364,2811,The_Social_Network
+2026-12-01,the-sopranos,The Sopranos,tv,TV,2026-11-29,5919,5433,5547.6,6020,5022,The_Sopranos
+2026-12-01,the-studio,The Studio,tv,TV,2026-11-29,1373,1323,1266.4,1373,1171,The_Studio_(TV_series)
+2026-12-01,the-substance,The Substance,movies,Movie,2026-11-29,2989,3197,2814.0,3254,2317,The_Substance
+2026-12-01,the-terminator,The Terminator,movies,Movie,2026-11-29,3180,3354,3195.3,3695,2783,The_Terminator
+2026-12-01,the-truman-show,The Truman Show,movies,Movie,2026-11-29,3029,2678,2907.1,3496,2678,The_Truman_Show
+2026-12-01,the-twilight-zone,The Twilight Zone,tv,TV,2026-11-29,2479,2146,2300.4,2819,2000,The_Twilight_Zone
+2026-12-01,the-two-towers,The Two Towers,movies,Movie,2026-11-29,2424,2231,1970.9,2424,1530,The_Lord_of_the_Rings:_The_Two_Towers
+2026-12-01,the-umbrella-academy,The Umbrella Academy,tv,TV,2026-11-29,1023,1026,1090.0,1359,921,The_Umbrella_Academy_(TV_series)
+2026-12-01,the-walking-dead,The Walking Dead,tv,TV,2026-11-29,4035,3782,3825.6,4137,3570,The_Walking_Dead_(TV_series)
+2026-12-01,the-white-lotus,The White Lotus,tv,TV,2026-11-29,5668,5190,4775.7,5668,4247,The_White_Lotus
+2026-12-01,the-wire,The Wire,tv,TV,2026-11-29,3693,3364,3360.4,3693,3144,The_Wire
+2026-12-01,the-witcher,The Witcher,tv,TV,2026-11-29,2781,2693,2693.0,3105,2485,The_Witcher_(TV_series)
+2026-12-01,the-wizard-of-oz,The Wizard of Oz,movies,Movie,2026-11-29,4837,4433,6580.4,16182,2860,The_Wizard_of_Oz
+2026-12-01,the-wolf-of-wall-street,The Wolf of Wall Street,movies,Movie,2026-11-29,2856,2859,2801.0,3062,2572,The_Wolf_of_Wall_Street_(2013_film)
+2026-12-01,the-x-files,The X-Files,tv,TV,2026-11-29,3621,3474,3266.4,3621,2957,The_X-Files
+2026-12-01,there-will-be-blood,There Will Be Blood,movies,Movie,2026-11-29,6452,3499,3714.6,6452,2664,There_Will_Be_Blood
+2026-12-01,titanic,Titanic,movies,Movie,2026-11-29,4482,4392,4223.0,4482,3962,Titanic_(1997_film)
+2026-12-01,top-gun-maverick,Top Gun: Maverick,movies,Movie,2026-11-29,3224,3256,3068.4,3256,2822,Top_Gun:_Maverick
+2026-12-01,toy-story,Toy Story,movies,Movie,2026-11-29,2424,2561,2216.1,2561,1947,Toy_Story
+2026-12-01,true-detective,True Detective,tv,TV,2026-11-29,4094,5431,3584.0,5431,2865,True_Detective
+2026-12-01,tulsa-king,Tulsa King,tv,TV,2026-11-29,12175,13465,11179.1,13465,8735,Tulsa_King
+2026-12-01,twilight,Twilight,movies,Movie,2026-11-29,2417,2376,2426.7,2786,2124,Twilight_(2008_film)
+2026-12-01,twin-peaks,Twin Peaks,tv,TV,2026-11-29,5744,5186,5080.0,5744,4763,Twin_Peaks
+2026-12-01,up,Up,movies,Movie,2026-11-29,2092,1624,1687.0,2092,1518,Up_(2009_film)
+2026-12-01,veep,Veep,tv,TV,2026-11-29,1478,1484,1431.0,1620,1277,Veep
+2026-12-01,vertigo,Vertigo,movies,Movie,2026-11-29,1978,1775,1785.9,1993,1489,Vertigo_(film)
+2026-12-01,vikings,Vikings,tv,TV,2026-11-29,1733,1531,1542.4,1733,1403,Vikings_(TV_series)
+2026-12-01,wall-e,WALL-E,movies,Movie,2026-11-29,1731,1631,1568.3,1731,1420,WALL-E
+2026-12-01,wandavision,WandaVision,tv,TV,2026-11-29,3468,3236,3198.7,3468,2958,WandaVision
+2026-12-01,wednesday,Wednesday,tv,TV,2026-11-29,2413,2420,2575.6,2836,2413,Wednesday_(TV_series)
+2026-12-01,westworld,Westworld,tv,TV,2026-11-29,2515,1860,1876.3,2515,1621,Westworld_(TV_series)
+2026-12-01,whiplash,Whiplash,movies,Movie,2026-11-29,4650,4133,3944.0,5020,2630,Whiplash_(2014_film)
+2026-12-01,wicked,Wicked,movies,Movie,2026-11-29,5352,3707,3669.1,5352,2726,Wicked_(2024_film)
+2026-12-01,yellowjackets,Yellowjackets,tv,TV,2026-11-29,21347,21153,20567.0,26438,14050,Yellowjackets_(TV_series)
+2026-12-01,yellowstone,Yellowstone,tv,TV,2026-11-29,6077,5166,4777.9,6077,4030,Yellowstone_(TV_series)
+2026-12-01,you,You,tv,TV,2026-11-29,2149,1913,1929.4,2172,1653,You_(TV_series)
+2026-12-01,your-name,Your Name,movies,Movie,2026-11-29,1555,1615,1539.0,1642,1426,Your_Name
+2026-12-01,zootopia,Zootopia,movies,Movie,2026-11-29,1838,1756,1589.9,1838,1357,Zootopia
