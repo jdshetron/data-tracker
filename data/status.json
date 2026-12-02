@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-01T03:56:50Z",
-  "run_date": "2026-12-01",
+  "run_time": "2026-12-02T11:52:12Z",
+  "run_date": "2026-12-02",
   "first_run_date": "2026-11-09",
-  "days_with_success": 21,
+  "days_with_success": 22,
   "items": 274,
   "new_today": [],
   "gone_today": [],
-  "previous_date": "2026-11-29",
+  "previous_date": "2026-12-01",
   "sources": [
     {
       "name": "tv",
